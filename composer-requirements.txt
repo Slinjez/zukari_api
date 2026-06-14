@@ -1,0 +1,6 @@
+Run these in zukari-api if not already installed:
+
+composer require doctrine/orm doctrine/doctrine-bundle doctrine/doctrine-migrations-bundle doctrine/dbal
+composer require symfony/security-bundle symfony/password-hasher symfony/serializer symfony/validator
+composer require lexik/jwt-authentication-bundle nelmio/cors-bundle google/apiclient
+composer require --dev symfony/maker-bundle

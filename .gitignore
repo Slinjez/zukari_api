@@ -1,52 +1,48 @@
-# Cache and logs (Symfony2)
-/app/cache/*
-/app/logs/*
-!app/cache/.gitkeep
-!app/logs/.gitkeep
+# Zukari monorepo gitignore
 
-# Email spool folder
-/app/spool/*
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
 
-# Cache, session files and logs (Symfony3)
-/var/cache/*
-/var/logs/*
-/var/sessions/*
-!var/cache/.gitkeep
-!var/logs/.gitkeep
-!var/sessions/.gitkeep
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+config/jwt/*.pem
+**/config/jwt/*.pem
 
-# Logs (Symfony4)
-/var/log/*
-!var/log/.gitkeep
+# PHP / Symfony
+vendor/
+var/cache/
+var/log/
+var/sessions/
+public/bundles/
+.phpunit.cache/
+composer.phar
 
-# Parameters
-/app/config/parameters.yml
-/app/config/parameters.ini
+# Symfony local runtime
+.symfony.local.yaml
 
-# Managed by Composer
-/app/bootstrap.php.cache
-/var/bootstrap.php.cache
-/bin/*
-!bin/console
-!bin/symfony_requirements
-/vendor/
+# Database / dumps
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+database-dumps/
+backups/
 
-# Assets and user uploads
-/web/bundles/
-/web/uploads/
+# Logs
+*.log
 
-# PHPUnit
-/app/phpunit.xml
-/phpunit.xml
+# Generated files
+*.tmp
+*.bak
 
-# Build data
-/build/
-
-# Composer PHAR
-/composer.phar
-
-# Backup entities generated with doctrine:generate:entities command
-**/Entity/*~
-
-# Embedded web-server pid file
-/.web-server-pid
+# Local archives / backups
+*.zip
+EOF
